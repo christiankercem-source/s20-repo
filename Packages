@@ -1,0 +1,16 @@
+Package: org.s20smartcontrol.local
+Version: 1.0-1
+Architecture: iphoneos-arm64
+Maintainer: S20 Smart Control
+Installed-Size: 917
+Depends: firmware (>= 15.0), ldid, uikittools
+Filename: debs/S20_Smart_Control_iOS15_Rootless.deb
+Size: 233346
+MD5sum: 798cb92eec8a44284aade0ff765eaa94
+SHA1: 10e526ce9b5854b1df5b92c38a9b458c2f090623
+SHA256: 7d4f6d022a78f3dcb886de4de73d66ee22b1ef6b1c0fe6bfb9f7884299d3ddfc
+Section: Utilities
+Description: Local Wi-Fi control for Orvibo WiWo-S20 smart plugs.
+ Original iOS 15 app packaged for rootless jailbreaks.
+Name: S20 Smart Control
+
