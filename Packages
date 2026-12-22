@@ -1,3 +1,29 @@
+Package: com.neko.autorenew
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: NekoRenew downstream package
+Depends: firmware (>= 15.0), uikittools
+Conflicts: com.yourepo.b4db1r3r3p0.reprovisionrebornagain, jp.soh.reprovision, com.matchstic.reprovision
+Replaces: com.yourepo.b4db1r3r3p0.reprovisionrebornagain, jp.soh.reprovision, com.matchstic.reprovision
+Provides: com.yourepo.b4db1r3r3p0.reprovisionrebornagain (= 0.8.5), jp.soh.reprovision
+Filename: debs/nekorenew.deb
+Size: 14842746
+MD5sum: d46b86f9d3c52208e1e248613286a83e
+SHA1: 224e574d53555b63fe268e73bb0b0f078c50350b
+SHA256: 54766c2c223bc3b120eff3f9cb539deb9266b4844ab6eb0a0455aca225ac840d
+Section: Utilities
+Priority: optional
+Homepage: https://github.com/qnblackcat/ReProvision-Reborn-Again
+Description: Standalone on-device IPA signing and automatic app renewal.
+ Contains the complete ReProvision Reborn Again 0.8.5 signing app and
+ background daemon, under AGPLv3. No separate ReProvision app is required.
+ Supports rootless iOS 15+ using a personal Apple Account. Free profiles
+ remain valid for 7 days, and automatic re-signing renews them before expiry.
+ Uses the original signing implementation; the app name and icon are customized.
+Author: Matt Clarke, Soh Satoh, b4db1r3, qnblackcat; NekoRenew packaging
+Icon: file:///var/jb/Applications/ReProvision.app/NekoRenew60@2x.png
+Name: NekoRenew (Standalone)
+
 Package: org.s20smartcontrol.local
 Version: 1.0-1
 Architecture: iphoneos-arm64
